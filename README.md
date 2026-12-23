@@ -9,3 +9,7 @@ Lima layar tersedia, yaitu Kasir, Tutup, Jejak, Skor, dan Cicil. Seluruh data ad
 ## Jeda Iklim
 
 Purwarupa klausul KUR yang menjeda cicilan otomatis ketika bencana datang, ada di folder `jeda-iklim`. Data simulasi, bukan layanan resmi bank, BMKG, atau BNPB.
+
+## BIAYAJEJAK buku besar bayangan
+
+Purwarupa versi pencocokan nota, omzet, dan foto sisa ada di folder `bayangan`. Data simulasi, bukan layanan resmi bank.
