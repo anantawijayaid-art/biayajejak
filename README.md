@@ -5,3 +5,7 @@ Purwarupa interaktif plugin kasir yang mengubah limbah dapur menjadi rupiah, lal
 Buka di https://anantawijayaid-art.github.io/biayajejak/
 
 Lima layar tersedia, yaitu Kasir, Tutup, Jejak, Skor, dan Cicil. Seluruh data adalah simulasi, dihitung di peramban, dan tidak dikirim ke mana pun. Purwarupa ini dibuat untuk lomba esai dan bukan produk bank mana pun.
+
+## Jeda Iklim
+
+Purwarupa klausul KUR yang menjeda cicilan otomatis ketika bencana datang, ada di folder `jeda-iklim`. Data simulasi, bukan layanan resmi bank, BMKG, atau BNPB.
